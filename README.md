@@ -210,9 +210,9 @@ String city   = "YourCity";
 
 ## 📸 Project Images
 
-| Circuit Diagram | System Architecture |
-|---|---|
-| ![Circuit Diagram](docs/circuit_diagram.png) | ![Architecture](docs/system_architecture.png) |
+| Circuit Diagram | System Architecture | Flowchart |
+|---|---|---|
+| ![Circuit Diagram](docs/smart_irrigation_circuit.png) | ![Architecture](docs/smart_irrigation_iot_architecture.svg) | ![Flowchart](docs/smart_irrigation_flowchart.svg) |
 
 | Code Snippet | Web UI Dashboard |
 |---|---|
