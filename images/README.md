@@ -1,11 +1,15 @@
 # images/
 
-This folder contains project photos and screenshots.
+This folder contains screenshots and UI captures from the Smart Irrigation System project.
 
-## Files to add:
-- `setup.jpg` — Photo of the actual hardware setup (breadboard, sensors, NodeMCU)
-- `blynk_dashboard.jpg` — Screenshot of the Blynk mobile app dashboard
+## Contents
 
-## Tips:
-- Take clear, well-lit photos of your hardware setup
-- Screenshot the Blynk app while system is running for best results
+| File | Description |
+|---|---|
+| `code_snippet.png` | Screenshot of the core Arduino firmware — Auto Mode decision logic |
+| `desktop_web_ui.png` | Screenshot of the Blynk web dashboard showing live sensor gauges and pump controls |
+
+## Notes
+
+- All screenshots were captured while the system was live and connected
+- Blynk dashboard runs at [blynk.cloud](https://blynk.cloud/)

@@ -1,11 +1,16 @@
 # docs/
 
-This folder contains technical documentation for the project.
+This folder contains all technical documentation and diagrams for the Smart Irrigation System project.
 
-## Files to add:
-- `circuit_diagram.png` — Full wiring/schematic diagram showing all component connections
-- `system_architecture.png` — Block diagram showing data flow between sensors, ESP8266, Blynk, and OpenWeatherMap
+## Contents
 
-## How to create:
-- Use [Fritzing](https://fritzing.org/) or [EasyEDA](https://easyeda.com/) for circuit diagrams
-- Use [draw.io](https://app.diagrams.net/) or PowerPoint for architecture diagrams
+| File | Description |
+|---|---|
+| `smart_irrigation_circuit.png` | Full wiring & circuit diagram showing all component connections to ESP8266 NodeMCU |
+| `smart_irrigation_iot_architecture.svg` | IoT system architecture — data flow between sensors, MCU, Blynk cloud, and OpenWeatherMap |
+| `smart_irrigation_flowchart.svg` | Irrigation decision flowchart — Auto Mode logic, sensor checks, and pump control |
+
+## Tools Used
+
+- **Circuit Diagram** — Drawn using EasyEDA / Fritzing
+- **Architecture & Flowchart** — Created using draw.io (diagrams.net)

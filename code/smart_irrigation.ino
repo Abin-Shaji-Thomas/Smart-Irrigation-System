@@ -2,10 +2,13 @@
  * ============================================================
  *  Smart Irrigation System using IoT
  * ============================================================
- *  Author  : Abin Shaji Thomas
- *  Platform: ESP8266 NodeMCU
- *  IDE     : Arduino IDE
- *  Version : 1.0.0
+ *  Authors  : Abin Shaji Thomas
+ *             Rohith Zacharias
+ *  Course   : IA3 Embedded Systems
+ *  Institute: Karunya Institute of Technology and Sciences
+ *  Platform : ESP8266 NodeMCU
+ *  IDE      : Arduino IDE
+ *  Version  : 1.0.0
  * ============================================================
  *
  *  HARDWARE CONNECTIONS
@@ -39,9 +42,10 @@
  */
 
 // ── Blynk Credentials ─────────────────────────────────────
-#define BLYNK_TEMPLATE_ID   "TMPL3js8ESKrI"
-#define BLYNK_TEMPLATE_NAME "Smart Irrigation System Based on Soil Moisture and"
-#define BLYNK_AUTH_TOKEN    "yb3cyHAqOPM00otae9eQFmYa4vvNA-Pi"
+// ⚠️  Replace with your own credentials from blynk.cloud
+#define BLYNK_TEMPLATE_ID   "YOUR_BLYNK_TEMPLATE_ID"
+#define BLYNK_TEMPLATE_NAME "YOUR_BLYNK_TEMPLATE_NAME"
+#define BLYNK_AUTH_TOKEN    "YOUR_BLYNK_AUTH_TOKEN"
 
 // ── Libraries ─────────────────────────────────────────────
 #include <ESP8266WiFi.h>
