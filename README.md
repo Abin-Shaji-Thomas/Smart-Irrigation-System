@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00A86B&center=true&vCenter=true&width=700&lines=🌱+Smart+Irrigation+System;IoT+%7C+ESP8266+%7C+Blynk+%7C+OpenWeatherMap;Automated+%7C+Efficient+%7C+Intelligent" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=🌱%20Smart%20Irrigation%20System&fontSize=38&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=IoT%20%7C%20ESP8266%20%7C%20Blynk%20%7C%20OpenWeatherMap&descAlignY=58&descSize=17" alt="Smart Irrigation System" width="100%"/>
 
 <br/>
 
@@ -61,21 +61,29 @@ The system operates in two modes:
 
 <br/>
 
-### 🏗️ System Architecture &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🔀 System Flowchart
-<div align="center">
-<img src="docs/smart_irrigation_iot_architecture.svg" alt="IoT System Architecture" width="420"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="docs/smart_irrigation_flowchart.svg" alt="System Flowchart" width="380"/>
-</div>
+<table>
+  <tr>
+    <th align="center">🏗️ System Architecture</th>
+    <th align="center">🔀 System Flowchart</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/smart_irrigation_iot_architecture.svg" alt="IoT System Architecture" width="420"/></td>
+    <td align="center"><img src="docs/smart_irrigation_flowchart.svg" alt="System Flowchart" width="380"/></td>
+  </tr>
+</table>
 
 <br/>
 
-### 💻 Code Snippet &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🌐 Blynk Web Dashboard
-<div align="center">
-<img src="images/code_snippet.png" alt="Arduino Code Snippet" width="420"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="images/desktop_web_ui.png" alt="Blynk Web UI Dashboard" width="420"/>
-</div>
+<table>
+  <tr>
+    <th align="center">💻 Code Snippet</th>
+    <th align="center">🌐 Blynk Web Dashboard</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/code_snippet.png" alt="Arduino Code Snippet" width="420"/></td>
+    <td align="center"><img src="images/desktop_web_ui.png" alt="Blynk Web UI Dashboard" width="420"/></td>
+  </tr>
+</table>
 
 ---
 
